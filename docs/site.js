@@ -71,4 +71,17 @@
       });
     });
   });
+
+  // Copy hotline button
+  const copyPhoneBtn = document.getElementById('btnCopyPhone');
+  if (copyPhoneBtn) {
+    copyPhoneBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('0942339229');
+        const oldHtml = copyPhoneBtn.innerHTML;
+        copyPhoneBtn.textContent = html.lang === 'en' ? 'Copied!' : 'Đã sao chép!';
+        setTimeout(() => { copyPhoneBtn.innerHTML = oldHtml; }, 2000);
+      } catch (_) {}
+    });
+  }
 })();

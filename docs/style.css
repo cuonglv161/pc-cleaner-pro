@@ -328,6 +328,46 @@ table.compare {
 .faq summary { font-weight: 600; cursor: pointer; font-size: 15.5px; }
 .faq p { color: var(--muted); margin: 10px 0 0; font-size: 15px; }
 
+/* Contact section */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+.contact-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact-card h3 {
+  margin: 0;
+  font-size: 18px;
+}
+.contact-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14.5px;
+}
+.contact-phone {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--text);
+  margin: 4px 0;
+}
+.contact-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
 /* Footer */
 footer {
   padding: 36px 0;
@@ -441,7 +481,7 @@ html[lang="en"] [data-l="vi"] {
 
 @media (max-width: 900px) {
   .grid { grid-template-columns: 1fr 1fr; }
-  .gallery, .plans { grid-template-columns: 1fr; }
+  .gallery, .plans, .contact-grid { grid-template-columns: 1fr; }
   .hero h1 { font-size: 36px; }
   nav.links a.hide-m { display: none; }
 }
