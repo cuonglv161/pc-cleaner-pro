@@ -3,134 +3,357 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PC Cleaner Pro - Dọn rác và tối ưu Windows an toàn</title>
-  <meta name="description" content="PC Cleaner Pro: Quét và dọn rác Windows an toàn với khu cách ly hoàn tác 7 ngày, bản đồ dung lượng ổ đĩa, tìm file trùng SHA-256, gỡ cài đặt sạch, dọn Registry có sao lưu, cập nhật phần mềm và quản lý khởi động.">
+  <title data-vi="PC Cleaner Pro - Dọn rác và tăng tốc Windows an toàn" data-en="PC Cleaner Pro - Clean junk files and speed up Windows safely">PC Cleaner Pro - Dọn rác và tăng tốc Windows an toàn</title>
+  <meta name="description" content="PC Cleaner Pro: Quét và dọn rác Windows an toàn với khu cách ly hoàn tác 7 ngày, phân tích ổ đĩa bản đồ dung lượng, tìm file trùng SHA-256, dọn Registry có sao lưu, gỡ cài đặt sạch và cập nhật phần mềm.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap nav-row">
-      <a class="brand" href="./">
-        <img src="icon.svg" alt="PC Cleaner Pro" width="32" height="32">
-        <span>PC Cleaner Pro</span>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <img src="icon.svg" alt="PC Cleaner Pro">
+      <span>PC Cleaner Pro</span>
+    </a>
+    <nav class="links">
+      <a class="hide-m" href="#features"><span data-l="vi">Tính năng</span><span data-l="en">Features</span></a>
+      <a href="#download"><span data-l="vi">Bản tải về</span><span data-l="en">Download</span></a>
+      <a class="hide-m" href="#faq">FAQ</a>
+      <select id="lang" class="lang" aria-label="Language">
+        <option value="vi">Tiếng Việt</option>
+        <option value="en">English</option>
+      </select>
+      <a class="btn small" data-download href="https://github.com/cuonglv161/pc-cleaner-pro/releases/download/v1.0.0/PC-Cleaner-Pro-Setup-1.0.0.exe">
+        <span data-l="vi">Tải về</span><span data-l="en">Download</span>
       </a>
-      <nav class="nav-links">
-        <a href="#features" data-vi="Tính năng" data-en="Features">Tính năng</a>
-        <a href="#download" data-vi="Tải về" data-en="Download">Tải về</a>
-        <a href="#faq">FAQ</a>
-        <select id="langSelect" class="lang-select" aria-label="Language">
-          <option value="vi" selected>Tiếng Việt</option>
-          <option value="en">English</option>
-        </select>
-        <a class="btn btn-sm" href="https://github.com/cuonglv161/pc-cleaner-pro/releases/latest/download/PC-Cleaner-Pro-Setup-1.0.0.exe" data-vi="Tải ngay (.exe)" data-en="Download (.exe)">Tải ngay (.exe)</a>
-      </nav>
-    </div>
-  </header>
+    </nav>
+  </div>
+</header>
 
-  <main>
-    <section class="hero">
-      <div class="wrap hero-inner">
-        <span class="badge" data-vi="Phiên bản 1.0.0 · Miễn phí đầy đủ tính năng · Mã nguồn mở" data-en="Version 1.0.0 · 100% Free Full Features · Open Source">Phiên bản 1.0.0 · Miễn phí đầy đủ tính năng · Mã nguồn mở</span>
-        <h1 data-vi="Máy tính gọn gàng, nhanh hơn.<br>An toàn tuyệt đối." data-en="A cleaner, faster Windows PC.<br>Completely safe.">Máy tính gọn gàng, nhanh hơn.<br>An toàn tuyệt đối.</h1>
-        <p class="lead" data-vi="PC Cleaner Pro quét sạch file rác, phân tích dung lượng bằng bản đồ trực quan, tìm file trùng theo nội dung SHA-256, gỡ phần mềm sạch, dọn Registry có sao lưu và cập nhật phần mềm trong một cú nhấp. Mọi file đã dọn đều được giữ lại 7 ngày để hoàn tác bất cứ lúc nào." data-en="PC Cleaner Pro cleans junk files safely, visualizes disk usage with an interactive treemap, finds exact SHA-256 duplicates, cleanly uninstalls apps, cleans Registry with automatic backups, and updates software in one click. Every cleaned file is kept for 7 days to undo anytime.">PC Cleaner Pro quét sạch file rác, phân tích dung lượng bằng bản đồ trực quan, tìm file trùng theo nội dung SHA-256, gỡ phần mềm sạch, dọn Registry có sao lưu và cập nhật phần mềm trong một cú nhấp. Mọi file đã dọn đều được giữ lại 7 ngày để hoàn tác bất cứ lúc nào.</p>
-
-        <div class="cta-row" id="download">
-          <a class="btn btn-primary" href="https://github.com/cuonglv161/pc-cleaner-pro/releases/latest/download/PC-Cleaner-Pro-Setup-1.0.0.exe">
-            <span data-vi="Tải bản cài đặt chuẩn (Setup .exe)" data-en="Download Windows Installer (.exe)">Tải bản cài đặt chuẩn (Setup .exe)</span>
-          </a>
-          <a class="btn btn-ghost" href="https://github.com/cuonglv161/pc-cleaner-pro/releases/latest/download/PC-Cleaner-Pro-Portable-1.0.0.exe">
-            <span data-vi="Tải bản chạy ngay (Portable .exe)" data-en="Download Portable (.exe)">Tải bản chạy ngay (Portable .exe)</span>
-          </a>
-        </div>
-        <div class="os-meta">Windows 10 / Windows 11 (64-bit) · <a href="https://github.com/cuonglv161/pc-cleaner-pro/releases" target="_blank" rel="noopener" data-vi="Xem tất cả bản phát hành trên GitHub" data-en="View all releases on GitHub">Xem tất cả bản phát hành trên GitHub</a></div>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1 data-l="vi">Máy tính gọn gàng, nhanh hơn.<br>Một cách an toàn.</h1>
+      <h1 data-l="en">A cleaner, faster computer.<br>Safely.</h1>
+      <p class="lead" data-l="vi">PC Cleaner Pro tìm file rác làm chậm máy, cho bạn xem rõ từng mục và dọn chỉ với một cú nhấp. Mọi file đã dọn được giữ lại 7 ngày trong khu cách ly để có thể hoàn tác bất cứ lúc nào.</p>
+      <p class="lead" data-l="en">PC Cleaner Pro finds the junk files that slow your computer down, shows you exactly what it found and lets you clean with one click. Every cleaned file is kept for 7 days, so you can always undo.</p>
+      <div class="cta">
+        <a class="btn" data-download href="https://github.com/cuonglv161/pc-cleaner-pro/releases/download/v1.0.0/PC-Cleaner-Pro-Setup-1.0.0.exe">
+          <span data-l="vi">Tải miễn phí (v1.0.0)</span><span data-l="en">Download free (v1.0.0)</span>
+        </a>
+        <a class="btn ghost" href="#download">
+          <span data-l="vi">Xem các bản cài đặt</span><span data-l="en">Compare builds</span>
+        </a>
       </div>
-    </section>
-
-    <section id="features" class="section-alt">
-      <div class="wrap">
-        <h2 data-vi="Đầy đủ mọi công cụ tối ưu máy tính" data-en="Everything you need to keep Windows fast">Đầy đủ mọi công cụ tối ưu máy tính</h2>
-        <p class="sub" data-vi="Không quảng cáo, không theo dõi, không cài kèm phần mềm lạ. Toàn bộ tính năng cao cấp đều mở sẵn miễn phí." data-en="No ads, no telemetry, no bundled software. Every advanced tool is unlocked for free.">Không quảng cáo, không theo dõi, không cài kèm phần mềm lạ. Toàn bộ tính năng cao cấp đều mở sẵn miễn phí.</p>
-
-        <div class="grid">
-          <div class="card">
-            <h3 data-vi="1. Quét và dọn rác an toàn" data-en="1. Safe scan and clean">1. Quét và dọn rác an toàn</h3>
-            <p data-vi="File tạm Windows, Windows Update cache, Delivery Optimization, Thumbnail, Shader cache, cache Chrome/Edge/Cốc Cốc/Firefox/Brave, Discord, Teams, Zalo, VS Code và báo cáo lỗi. Quét chỉ đọc, mục cần cân nhắc không bao giờ chọn sẵn." data-en="Windows temp, Windows Update cache, Delivery Optimization, thumbnails, browser caches, app caches and crash dumps. Read-only scan; caution items are never checked by default.">File tạm Windows, Windows Update cache, Delivery Optimization, Thumbnail, Shader cache, cache Chrome/Edge/Cốc Cốc/Firefox/Brave, Discord, Teams, Zalo, VS Code và báo cáo lỗi. Quét chỉ đọc, mục cần cân nhắc không bao giờ chọn sẵn.</p>
-          </div>
-          <div class="card">
-            <h3 data-vi="2. Hoàn tác trong 7 ngày" data-en="2. 7-day undo quarantine">2. Hoàn tác trong 7 ngày</h3>
-            <p data-vi="Mọi file đã dọn được đưa vào khu cách ly trước khi xóa hẳn. Nếu đổi ý, bạn có thể khôi phục cả phiên hoặc từng file lẻ về đúng thư mục gốc trong mục Lịch sử." data-en="Cleaned files are moved into a local quarantine first. Restore an entire session or individual files back to their original paths anytime within 7 days.">Mọi file đã dọn được đưa vào khu cách ly trước khi xóa hẳn. Nếu đổi ý, bạn có thể khôi phục cả phiên hoặc từng file lẻ về đúng thư mục gốc trong mục Lịch sử.</p>
-          </div>
-          <div class="card">
-            <h3 data-vi="3. Phân tích ổ đĩa trực quan" data-en="3. Visual disk analysis">3. Phân tích ổ đĩa trực quan</h3>
-            <p data-vi="Bản đồ dung lượng Squarified Treemap cho thấy thư mục nào đang chiếm nhiều chỗ nhất. Bấm trực tiếp vào từng ô màu để xem sâu bên trong kèm danh sách 50 file lớn nhất." data-en="Interactive Squarified Treemap shows exactly what takes up space. Click any folder block to drill down instantly, alongside the Top 50 largest files.">Bản đồ dung lượng Squarified Treemap cho thấy thư mục nào đang chiếm nhiều chỗ nhất. Bấm trực tiếp vào từng ô màu để xem sâu bên trong kèm danh sách 50 file lớn nhất.</p>
-          </div>
-          <div class="card">
-            <h3 data-vi="4. Tìm file trùng theo SHA-256" data-en="4. Exact SHA-256 duplicate finder">4. Tìm file trùng theo SHA-256</h3>
-            <p data-vi="So sánh nội dung thực tế qua 3 tầng (kích thước, băm cục bộ, băm SHA-256 toàn file) để tìm ảnh, video, tài liệu trùng hệt nhau bất kể khác tên. Tự động giữ bản gốc cũ nhất." data-en="3-stage content verification (size, partial hash, full SHA-256) finds byte-identical files regardless of filename, with smart auto-select keeping the oldest original.">So sánh nội dung thực tế qua 3 tầng (kích thước, băm cục bộ, băm SHA-256 toàn file) để tìm ảnh, video, tài liệu trùng hệt nhau bất kể khác tên. Tự động giữ bản gốc cũ nhất.</p>
-          </div>
-          <div class="card">
-            <h3 data-vi="5. Gỡ cài đặt sạch" data-en="5. Clean uninstaller">5. Gỡ cài đặt sạch</h3>
-            <p data-vi="Gỡ ứng dụng bằng trình gỡ chính thức rồi tự động rà soát các thư mục dư thừa còn sót lại trong AppData, ProgramData và thư mục cài đặt." data-en="Runs the official app uninstaller and scans AppData, ProgramData and install folders for leftover files to quarantine safely.">Gỡ ứng dụng bằng trình gỡ chính thức rồi tự động rà soát các thư mục dư thừa còn sót lại trong AppData, ProgramData và thư mục cài đặt.</p>
-          </div>
-          <div class="card">
-            <h3 data-vi="6. Dọn Registry có sao lưu .reg" data-en="6. Registry cleaner with auto-backup">6. Dọn Registry có sao lưu .reg</h3>
-            <p data-vi="Quét 5 nhóm Registry hỏng an toàn (MUI Cache, Shared DLLs, App Paths, Startup, Uninstall). Bắt buộc tạo bản sao lưu .reg tự động trước khi dọn và khôi phục 1 click." data-en="Scans 5 safe broken Registry categories and always exports an automatic .reg backup before removing anything, with 1-click restore.">Quét 5 nhóm Registry hỏng an toàn (MUI Cache, Shared DLLs, App Paths, Startup, Uninstall). Bắt buộc tạo bản sao lưu .reg tự động trước khi dọn và khôi phục 1 click.</p>
-          </div>
-          <div class="card">
-            <h3 data-vi="7. Cập nhật phần mềm và Driver" data-en="7. Software &amp; driver updates">7. Cập nhật phần mềm và Driver</h3>
-            <p data-vi="Kiểm tra phiên bản mới của phần mềm đang cài qua Windows Package Manager (winget) và cập nhật trong một cú nhấp, kèm quét Driver chính hãng qua Windows Update." data-en="Checks installed apps for updates via winget with 1-click upgrade, plus scans pending official vendor drivers through Windows Update.">Kiểm tra phiên bản mới của phần mềm đang cài qua Windows Package Manager (winget) và cập nhật trong một cú nhấp, kèm quét Driver chính hãng qua Windows Update.</p>
-          </div>
-          <div class="card">
-            <h3 data-vi="8. Quản lý khởi động (Startup)" data-en="8. Startup manager">8. Quản lý khởi động (Startup)</h3>
-            <p data-vi="Tắt nhanh các ứng dụng tự chạy cùng Windows theo đúng chuẩn StartupApproved của Task Manager để rút ngắn thời gian khởi động, có thể bật lại bất cứ lúc nào." data-en="Disable slow boot apps non-destructively using Windows Task Manager's native StartupApproved mechanism, reversible anytime.">Tắt nhanh các ứng dụng tự chạy cùng Windows theo đúng chuẩn StartupApproved của Task Manager để rút ngắn thời gian khởi động, có thể bật lại bất cứ lúc nào.</p>
-          </div>
-          <div class="card">
-            <h3 data-vi="9. Dọn tự động theo lịch" data-en="9. Scheduled automatic cleaning">9. Dọn tự động theo lịch</h3>
-            <p data-vi="Cài lịch tự dọn hằng ngày, hằng tuần hoặc hằng tháng qua Windows Task Scheduler, chạy nền nhẹ nhàng ở khay hệ thống và hỗ trợ giao diện Sáng/Tối song ngữ Việt - Anh." data-en="Schedule daily, weekly or monthly silent cleaning via Windows Task Scheduler, with system tray support, Light/Dark themes and Vietnamese/English UI.">Cài lịch tự dọn hằng ngày, hằng tuần hoặc hằng tháng qua Windows Task Scheduler, chạy nền nhẹ nhàng ở khay hệ thống và hỗ trợ giao diện Sáng/Tối song ngữ Việt - Anh.</p>
-          </div>
-        </div>
+      <div class="os">
+        <span data-l="vi">Windows 10 / 11 (64-bit) · Mở khóa 100% tính năng miễn phí · Mã nguồn mở MIT</span>
+        <span data-l="en">Windows 10 / 11 (64-bit) · All features 100% free · Open Source (MIT)</span>
       </div>
-    </section>
-
-    <section id="faq">
-      <div class="wrap faq-wrap">
-        <h2 data-vi="Câu hỏi thường gặp" data-en="Frequently asked questions">Câu hỏi thường gặp</h2>
-        <details open>
-          <summary data-vi="Nên chọn bản Setup (.exe) hay bản Portable (.exe)?" data-en="Should I download Setup (.exe) or Portable (.exe)?">Nên chọn bản Setup (.exe) hay bản Portable (.exe)?</summary>
-          <p data-vi="Bản Setup (.exe) cài đặt chuẩn vào máy, tạo biểu tượng trên Desktop và Start Menu, phù hợp dùng lâu dài. Bản Portable (.exe) nhấp đúp chạy ngay không cần cài đặt, tiện chép USB dùng trên nhiều máy." data-en="Setup (.exe) installs normally with Desktop and Start Menu shortcuts for daily use. Portable (.exe) runs directly with no installation required.">Bản Setup (.exe) cài đặt chuẩn vào máy, tạo biểu tượng trên Desktop và Start Menu, phù hợp dùng lâu dài. Bản Portable (.exe) nhấp đúp chạy ngay không cần cài đặt, tiện chép USB dùng trên nhiều máy.</p>
-        </details>
-        <details>
-          <summary data-vi="Windows hiện cảnh báo 'Windows protected your PC' thì làm sao?" data-en="Why does Windows SmartScreen show 'Windows protected your PC'?">Windows hiện cảnh báo 'Windows protected your PC' thì làm sao?</summary>
-          <p data-vi="Ứng dụng mới phát hành chưa có chứng thư số trả phí có thể bị Windows SmartScreen cảnh báo lần đầu. Hãy bấm 'More info' (Thông tin thêm) rồi chọn 'Run anyway' (Vẫn chạy). Toàn bộ mã nguồn công khai minh bạch trên GitHub để bạn kiểm tra." data-en="New unsigned open-source releases can trigger Windows SmartScreen initially. Click 'More info' and then 'Run anyway'. Full source code is publicly auditable on GitHub.">Ứng dụng mới phát hành chưa có chứng thư số trả phí có thể bị Windows SmartScreen cảnh báo lần đầu. Hãy bấm 'More info' (Thông tin thêm) rồi chọn 'Run anyway' (Vẫn chạy). Toàn bộ mã nguồn công khai minh bạch trên GitHub để bạn kiểm tra.</p>
-        </details>
-        <details>
-          <summary data-vi="Phần mềm có xóa nhầm dữ liệu cá nhân hay mật khẩu trình duyệt không?" data-en="Can it accidentally delete personal files or browser passwords?">Phần mềm có xóa nhầm dữ liệu cá nhân hay mật khẩu trình duyệt không?</summary>
-          <p data-vi="Không. Phần mềm có lớp khóa cứng chặn xóa thư mục hệ thống và dữ liệu cá nhân (Documents, Desktop, Pictures...). Trình duyệt chỉ dọn bộ nhớ đệm web (cache), giữ nguyên mật khẩu, dấu trang và cookie đăng nhập. Mọi file đã dọn đều giữ trong khu cách ly 7 ngày để hoàn tác." data-en="No. Protected system and personal folders are strictly blocked. Browser cleaning only touches web caches while keeping passwords, bookmarks and logins intact. Every cleaned file is retained in 7-day quarantine.">Không. Phần mềm có lớp khóa cứng chặn xóa thư mục hệ thống và dữ liệu cá nhân (Documents, Desktop, Pictures...). Trình duyệt chỉ dọn bộ nhớ đệm web (cache), giữ nguyên mật khẩu, dấu trang và cookie đăng nhập. Mọi file đã dọn đều giữ trong khu cách ly 7 ngày để hoàn tác.</p>
-        </details>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="wrap footer-row">
-      <span>PC Cleaner Pro · MIT License</span>
-      <div class="footer-links">
-        <a href="https://github.com/cuonglv161/pc-cleaner-pro" target="_blank" rel="noopener">GitHub Repository</a>
-        <a href="https://github.com/cuonglv161/pc-cleaner-pro/releases" target="_blank" rel="noopener">Releases</a>
+      <div class="shot">
+        <img src="img/clean-vi.png" data-src-vi="img/clean-vi.png" data-src-en="img/clean-en.png" alt="PC Cleaner Pro scan results" width="1200" height="760">
       </div>
     </div>
-  </footer>
+  </section>
 
-  <script>
-    const sel = document.getElementById('langSelect');
-    function applyLang(lang) {
-      document.documentElement.lang = lang;
-      document.querySelectorAll('[data-' + lang + ']').forEach((el) => {
-        el.innerHTML = el.getAttribute('data-' + lang);
-      });
-    }
-    sel.addEventListener('change', () => applyLang(sel.value));
-  </script>
+  <section id="features" class="alt">
+    <div class="wrap">
+      <h2>
+        <span data-l="vi">Đủ những gì cần, không thừa</span>
+        <span data-l="en">Everything you need, nothing you don't</span>
+      </h2>
+      <p class="sub" data-l="vi">Ứng dụng desktop Windows gọn gàng, minh bạch mã nguồn. Không quảng cáo, không cài kèm phần mềm lạ, không theo dõi người dùng.</p>
+      <p class="sub" data-l="en">A clean, open-source Windows desktop app. No ads, no bundled software, no tracking.</p>
+
+      <div class="grid">
+        <div class="card">
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg>
+          </div>
+          <h3><span data-l="vi">Quét và dọn an toàn</span><span data-l="en">Safe scan and clean</span></h3>
+          <p data-l="vi">File tạm Windows, cache trình duyệt (Chrome, Edge, Cốc Cốc, Firefox, Brave), Windows Update, cache ứng dụng, nhật ký và Thùng rác. Quét chỉ đọc, không bao giờ xóa gì.</p>
+          <p data-l="en">Windows temp files, browser caches, Windows Update leftovers, app caches, logs and Recycle Bin. Read-only scan never deletes anything.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          </div>
+          <h3><span data-l="vi">Hoàn tác trong 7 ngày</span><span data-l="en">Undo for 7 days</span></h3>
+          <p data-l="vi">Mọi file đã dọn được đưa vào khu cách ly an toàn trước. Đổi ý thì khôi phục nguyên vẹn cả phiên hoặc từng file trong mục Lịch sử.</p>
+          <p data-l="en">Cleaned files go to a local quarantine first. Changed your mind? Restore an entire session or single files from History.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18"/><path d="M12 12h9"/></svg>
+          </div>
+          <h3><span data-l="vi">Phân tích ổ đĩa</span><span data-l="en">Disk analysis</span></h3>
+          <p data-l="vi">Bản đồ dung lượng Squarified Treemap trực quan cho thấy thư mục nào chiếm nhiều chỗ nhất, kèm danh sách Top 50 file lớn nhất.</p>
+          <p data-l="en">Interactive Squarified Treemap shows what takes up space on your drive, plus the Top 50 largest files.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3><span data-l="vi">Quản lý khởi động</span><span data-l="en">Startup manager</span></h3>
+          <p data-l="vi">Tắt các ứng dụng tự chạy cùng Windows theo đúng chuẩn Task Manager (StartupApproved) để khởi động nhanh hơn, bật lại bất cứ lúc nào.</p>
+          <p data-l="en">Turn off apps that slow down Windows boot using the native StartupApproved mechanism. Reversible anytime.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          </div>
+          <h3>
+            <span data-l="vi">Dọn tự động theo lịch</span><span data-l="en">Scheduled cleaning</span>
+            <span class="tag">FREE</span>
+          </h3>
+          <p data-l="vi">Tự dọn hằng ngày, hằng tuần hoặc hằng tháng qua Windows Task Scheduler, chạy nền ở khay hệ thống mà không làm phiền.</p>
+          <p data-l="en">Clean automatically every day, week or month via Windows Task Scheduler, quietly from the system tray.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </div>
+          <h3>
+            <span data-l="vi">Tìm file trùng</span><span data-l="en">Duplicate finder</span>
+            <span class="tag">FREE</span>
+          </h3>
+          <p data-l="vi">Tìm ảnh, video, tài liệu giống hệt nhau theo nội dung SHA-256 (3 tầng siêu tốc), không chỉ dựa vào tên file.</p>
+          <p data-l="en">Find byte-identical photos, videos and documents using 3-stage SHA-256 content hashing, not just filenames.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          </div>
+          <h3>
+            <span data-l="vi">Dọn Registry</span><span data-l="en">Registry cleaning</span>
+            <span class="tag">FREE</span>
+          </h3>
+          <p data-l="vi">Xóa các mục hỏng do phần mềm cũ để lại, luôn bắt buộc tự động sao lưu file .reg trước khi dọn để khôi phục 1 click.</p>
+          <p data-l="en">Remove broken Registry entries left by old software, with a mandatory automatic .reg backup before every clean.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg>
+          </div>
+          <h3>
+            <span data-l="vi">Gỡ cài đặt sạch</span><span data-l="en">Clean uninstall</span>
+            <span class="tag">FREE</span>
+          </h3>
+          <p data-l="vi">Gỡ phần mềm bằng trình gỡ chính thức rồi tự động quét thư mục và thiết lập còn sót lại trong AppData, ProgramData.</p>
+          <p data-l="en">Uninstall apps cleanly and scan for leftover folders and settings in AppData and ProgramData.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-9 9 9 9 0 0 1-9-9 9 9 0 0 1 9-9c2.5 0 4.8 1 6.4 2.6L21 8"/><path d="M21 3v5h-5"/></svg>
+          </div>
+          <h3>
+            <span data-l="vi">Cập nhật phần mềm, driver</span><span data-l="en">Software &amp; driver updates</span>
+            <span class="tag">FREE</span>
+          </h3>
+          <p data-l="vi">Quét bản mới của phần mềm đang cài qua winget và cập nhật trong một cú nhấp, kèm quét Driver chính hãng qua Windows Update.</p>
+          <p data-l="en">Check installed apps via winget and update in one click, plus scan official vendor drivers through Windows Update.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>
+        <span data-l="vi">Hình ảnh thực tế</span>
+        <span data-l="en">See it in action</span>
+      </h2>
+      <p class="sub" data-l="vi">Có giao diện Tiếng Việt và Tiếng Anh, hỗ trợ cả chế độ Sáng (Light) và Tối (Dark).</p>
+      <p class="sub" data-l="en">Available in Vietnamese and English, with both Light and Dark themes.</p>
+      <div class="gallery">
+        <figure>
+          <div class="shot">
+            <img loading="lazy" src="img/disk-vi.png" data-src-vi="img/disk-vi.png" data-src-en="img/disk-en.png" alt="Disk analysis treemap" width="1200" height="760">
+          </div>
+          <figcaption><span data-l="vi">Phân tích ổ đĩa &amp; Bản đồ dung lượng</span><span data-l="en">Disk analysis &amp; Storage treemap</span></figcaption>
+        </figure>
+        <figure>
+          <div class="shot">
+            <img loading="lazy" src="img/updates-vi.png" data-src-vi="img/updates-vi.png" data-src-en="img/updates-en.png" alt="Software and driver updates" width="1200" height="760">
+          </div>
+          <figcaption><span data-l="vi">Cập nhật phần mềm và driver</span><span data-l="en">Software and driver updates</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="alt">
+    <div class="wrap">
+      <h2>
+        <span data-l="vi">Tải về miễn phí 100%</span>
+        <span data-l="en">100% Free Download</span>
+      </h2>
+      <p class="sub" data-l="vi">Mở khóa sẵn toàn bộ tính năng cao cấp, không giới hạn, không cần key bản quyền. Chọn phiên bản phù hợp với nhu cầu sử dụng của bạn.</p>
+      <p class="sub" data-l="en">Every single feature is unlocked forever with no license key required. Pick the package that fits your workflow.</p>
+
+      <div class="plans">
+        <div class="plan hl">
+          <h3>
+            <span data-l="vi">Bản cài đặt chuẩn (Setup)</span>
+            <span data-l="en">Windows Installer (Setup)</span>
+            <span class="tag"><span data-l="vi">KHUYÊN DÙNG</span><span data-l="en">RECOMMENDED</span></span>
+          </h3>
+          <div class="price">0 đ</div>
+          <div class="per"><span data-l="vi">v1.0.0 · Windows 10/11 64-bit · 87,2 MB</span><span data-l="en">v1.0.0 · Windows 10/11 64-bit · 87.2 MB</span></div>
+          <ul>
+            <li><span data-l="vi">Trình cài đặt NSIS chuẩn Windows</span><span data-l="en">Standard Windows NSIS installer</span></li>
+            <li><span data-l="vi">Tự tạo shortcut ngoài Desktop và Start Menu</span><span data-l="en">Creates Desktop &amp; Start Menu shortcuts</span></li>
+            <li><span data-l="vi">Hỗ trợ đầy đủ lịch dọn tự động &amp; khay hệ thống</span><span data-l="en">Full scheduled cleaning &amp; system tray support</span></li>
+            <li><span data-l="vi">Gỡ cài đặt gọn gàng qua Windows Settings</span><span data-l="en">Clean uninstall via Windows Settings</span></li>
+          </ul>
+          <a class="btn" href="https://github.com/cuonglv161/pc-cleaner-pro/releases/download/v1.0.0/PC-Cleaner-Pro-Setup-1.0.0.exe">
+            <span data-l="vi">Tải PC-Cleaner-Pro-Setup-1.0.0.exe</span>
+            <span data-l="en">Download PC-Cleaner-Pro-Setup-1.0.0.exe</span>
+          </a>
+          <div class="sha-box">SHA-256: 46523756fdcd5b5974accbfa1f856ddb878ad82d5f29786ce7dbdd096da61f6b</div>
+        </div>
+
+        <div class="plan">
+          <h3>
+            <span data-l="vi">Bản chạy ngay (Portable)</span>
+            <span data-l="en">Portable Edition</span>
+          </h3>
+          <div class="price">0 đ</div>
+          <div class="per"><span data-l="vi">v1.0.0 · Windows 10/11 64-bit · 80,1 MB</span><span data-l="en">v1.0.0 · Windows 10/11 64-bit · 80.1 MB</span></div>
+          <ul>
+            <li><span data-l="vi">Nhấp đúp chạy ngay, không cần cài đặt</span><span data-l="en">Double-click to run, zero installation</span></li>
+            <li><span data-l="vi">Tiện chép vào USB dùng trên nhiều máy tính</span><span data-l="en">Great for USB drives and multiple PCs</span></li>
+            <li><span data-l="vi">Đầy đủ 100% tính năng như bản cài đặt</span><span data-l="en">Identical 100% feature set</span></li>
+            <li><span data-l="vi">Vẫn giữ khu cách ly hoàn tác 7 ngày</span><span data-l="en">Includes full 7-day undo quarantine</span></li>
+          </ul>
+          <a class="btn ghost" href="https://github.com/cuonglv161/pc-cleaner-pro/releases/download/v1.0.0/PC-Cleaner-Pro-Portable-1.0.0.exe">
+            <span data-l="vi">Tải PC-Cleaner-Pro-Portable-1.0.0.exe</span>
+            <span data-l="en">Download PC-Cleaner-Pro-Portable-1.0.0.exe</span>
+          </a>
+          <div class="sha-box">SHA-256: c9baf04f48e70dd94037243bef12fa662a5dfd5f8c3889e2b60654d222566048</div>
+        </div>
+      </div>
+
+      <p class="note">
+        <span data-l="vi">Phát hành chính thức trên <a href="https://github.com/cuonglv161/pc-cleaner-pro/releases/tag/v1.0.0" target="_blank" rel="noopener">GitHub Releases</a> · Mã nguồn mở công khai tại <a href="https://github.com/cuonglv161/pc-cleaner-pro" target="_blank" rel="noopener">cuonglv161/pc-cleaner-pro</a>.</span>
+        <span data-l="en">Hosted directly on <a href="https://github.com/cuonglv161/pc-cleaner-pro/releases/tag/v1.0.0" target="_blank" rel="noopener">GitHub Releases</a> · Open-source repository at <a href="https://github.com/cuonglv161/pc-cleaner-pro" target="_blank" rel="noopener">cuonglv161/pc-cleaner-pro</a>.</span>
+      </p>
+
+      <table class="compare">
+        <thead>
+          <tr>
+            <th><span data-l="vi">Tính năng</span><span data-l="en">Feature</span></th>
+            <th>Setup (.exe)</th>
+            <th>Portable (.exe)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span data-l="vi">Quét và dọn rác an toàn</span><span data-l="en">Safe scan and clean</span></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+          <tr><td><span data-l="vi">Hoàn tác (khu cách ly 7 ngày)</span><span data-l="en">Undo (7-day quarantine)</span></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+          <tr><td><span data-l="vi">Phân tích ổ đĩa &amp; Bản đồ dung lượng</span><span data-l="en">Disk analysis &amp; Treemap</span></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+          <tr><td><span data-l="vi">Quản lý khởi động (StartupApproved)</span><span data-l="en">Startup manager</span></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+          <tr><td><span data-l="vi">Dọn tự động theo lịch (Task Scheduler)</span><span data-l="en">Scheduled automatic cleaning</span></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+          <tr><td><span data-l="vi">Tìm file trùng theo nội dung SHA-256</span><span data-l="en">SHA-256 duplicate file finder</span></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+          <tr><td><span data-l="vi">Dọn Registry kèm tự sao lưu .reg</span><span data-l="en">Registry cleaner with .reg backup</span></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+          <tr><td><span data-l="vi">Gỡ cài đặt sạch kèm quét file sót</span><span data-l="en">Clean uninstall with leftover scan</span></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+          <tr><td><span data-l="vi">Quét cập nhật phần mềm (winget) &amp; Driver</span><span data-l="en">Software (winget) &amp; Driver updates</span></td><td class="yes">✓</td><td class="yes">✓</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="wrap">
+      <h2><span data-l="vi">Câu hỏi thường gặp</span><span data-l="en">Frequently asked questions</span></h2>
+      <p class="sub"></p>
+
+      <details open>
+        <summary><span data-l="vi">Có an toàn không? Có xóa nhầm file quan trọng hay mật khẩu không?</span><span data-l="en">Is it safe? Can it delete important files or passwords?</span></summary>
+        <p data-l="vi">PC Cleaner Pro chỉ quét các vị trí rác đã xác định rõ và tích hợp lớp khóa cứng chặn xóa thư mục hệ thống (System32, WinSxS) cùng thư mục cá nhân (Documents, Desktop, Pictures...). Trình duyệt chỉ dọn cache web, giữ nguyên mật khẩu và phiên đăng nhập. Mục "cần cân nhắc" không bao giờ chọn sẵn và mọi file dọn đều lưu trong khu cách ly 7 ngày để khôi phục.</p>
+        <p data-l="en">PC Cleaner Pro only scans well-known junk locations and enforces hard-coded guards protecting Windows system and personal folders. Browser cleaning touches web caches only while keeping passwords and logins safe. Caution items are never checked by default, and cleaned files are kept in 7-day quarantine.</p>
+      </details>
+
+      <details>
+        <summary><span data-l="vi">Windows báo "Windows protected your PC", vì sao?</span><span data-l="en">Windows shows "Windows protected your PC". Why?</span></summary>
+        <p data-l="vi">Phần mềm mã nguồn mở mới phát hành chưa mua chứng thư số trả phí có thể bị Windows SmartScreen cảnh báo ở lần mở đầu tiên. Bạn chỉ cần bấm "More info" (Thông tin thêm) rồi chọn "Run anyway" (Vẫn chạy). Bạn cũng có thể đối chiếu mã SHA-256 và kiểm tra toàn bộ mã nguồn công khai trên GitHub.</p>
+        <p data-l="en">New unsigned open-source releases can trigger Windows SmartScreen initially. Click "More info" and then "Run anyway". You can verify the SHA-256 checksums and audit the complete source code on GitHub.</p>
+      </details>
+
+      <details>
+        <summary><span data-l="vi">Phần mềm có cần kết nối Internet không?</span><span data-l="en">Does it require an Internet connection?</span></summary>
+        <p data-l="vi">Không. Toàn bộ tính năng quét dọn rác, phân tích ổ đĩa, tìm file trùng, gỡ cài đặt, dọn Registry và quản lý khởi động hoạt động hoàn toàn ngoại tuyến (offline). Ứng dụng chỉ cần mạng khi bạn chủ động bấm quét cập nhật phần mềm (winget) hoặc Driver (Windows Update).</p>
+        <p data-l="en">No. Cleaning, disk analysis, duplicate finding, uninstalling, Registry cleaning and startup management work 100% offline. Internet is only used when you manually scan for software (winget) or driver updates.</p>
+      </details>
+
+      <details>
+        <summary><span data-l="vi">Khi nào nên bấm "Chạy với quyền quản trị"?</span><span data-l="en">When should I click "Run as Administrator"?</span></summary>
+        <p data-l="vi">Phần mềm hoạt động bình thường với quyền người dùng chuẩn. Bạn chỉ cần bấm nút "Chạy với quyền quản trị" ở góc dưới bên trái khi muốn dọn sâu Bộ nhớ đệm Windows Update, Delivery Optimization, nhật ký hệ thống hoặc tắt mục khởi động cấp hệ thống (HKLM).</p>
+        <p data-l="en">Standard permissions cover most cleaning tasks. Use "Run as Administrator" at the bottom-left only when you want to clean Windows Update cache, Delivery Optimization, system logs, or toggle machine-wide (HKLM) startup items.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> PC Cleaner Pro · MIT License</span>
+    <nav>
+      <a href="https://github.com/cuonglv161/pc-cleaner-pro" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/cuonglv161/pc-cleaner-pro/releases" target="_blank" rel="noopener">Releases</a>
+      <a href="https://github.com/cuonglv161/pc-cleaner-pro/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>
+      <a data-download href="https://github.com/cuonglv161/pc-cleaner-pro/releases/download/v1.0.0/PC-Cleaner-Pro-Setup-1.0.0.exe">
+        <span data-l="vi">Tải về</span><span data-l="en">Download</span>
+      </a>
+    </nav>
+  </div>
+</footer>
+
+<dialog id="downloadDialog" class="dl">
+  <div class="dl-head">
+    <div>
+      <h3><span data-l="vi">Tải PC Cleaner Pro v1.0.0</span><span data-l="en">Download PC Cleaner Pro v1.0.0</span></h3>
+      <p><span data-l="vi">Chọn phiên bản phù hợp cho máy Windows 10/11 (64-bit) của bạn.</span><span data-l="en">Choose the build for your Windows 10/11 (64-bit) computer.</span></p>
+    </div>
+    <button type="button" id="dlClose" class="dl-x" aria-label="Close">×</button>
+  </div>
+  <div class="dl-list">
+    <a class="dl-opt rec" href="https://github.com/cuonglv161/pc-cleaner-pro/releases/download/v1.0.0/PC-Cleaner-Pro-Setup-1.0.0.exe">
+      <div class="dl-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </div>
+      <div class="grow">
+        <div class="t"><span data-l="vi">Windows 64-bit · Bản cài đặt chuẩn</span><span data-l="en">Windows 64-bit · Standard Installer</span></div>
+        <div class="m">PC-Cleaner-Pro-Setup-1.0.0.exe · 87,2 MB</div>
+      </div>
+      <span class="dl-tag"><span data-l="vi">Khuyên dùng</span><span data-l="en">Recommended</span></span>
+      <span class="dl-arrow">↓</span>
+    </a>
+
+    <a class="dl-opt" href="https://github.com/cuonglv161/pc-cleaner-pro/releases/download/v1.0.0/PC-Cleaner-Pro-Portable-1.0.0.exe">
+      <div class="dl-ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+      </div>
+      <div class="grow">
+        <div class="t"><span data-l="vi">Windows 64-bit · Bản Portable chạy ngay</span><span data-l="en">Windows 64-bit · Portable (No Install)</span></div>
+        <div class="m">PC-Cleaner-Pro-Portable-1.0.0.exe · 80,1 MB</div>
+      </div>
+      <span class="dl-arrow">↓</span>
+    </a>
+  </div>
+  <div class="dl-note">
+    <p data-l="vi">Lần mở đầu tiên trên Windows có thể hiện cảnh báo SmartScreen ("Windows protected your PC") do file chưa ký chứng thư số trả phí. Bấm <strong>More info</strong> rồi chọn <strong>Run anyway</strong>.</p>
+    <p data-l="en">Windows SmartScreen may show a warning on first run for new unsigned open-source builds. Click <strong>More info</strong> and then <strong>Run anyway</strong>.</p>
+    <p><a href="https://github.com/cuonglv161/pc-cleaner-pro/releases/tag/v1.0.0" target="_blank" rel="noopener"><span data-l="vi">Xem trang GitHub Releases và mã kiểm tra SHA-256 →</span><span data-l="en">View GitHub Releases &amp; SHA-256 checksums →</span></a></p>
+  </div>
+</dialog>
+
+<script src="site.js"></script>
 </body>
 </html>
