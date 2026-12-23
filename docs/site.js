@@ -58,4 +58,17 @@
       if (e.target === dlDialog) dlDialog.close();
     });
   }
+
+  // Lifetime / Yearly pricing toggle
+  document.querySelectorAll('.toggle button[data-show]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = btn.getAttribute('data-show');
+      document.querySelectorAll('.toggle button[data-show]').forEach((b) => {
+        b.classList.toggle('on', b === btn);
+      });
+      document.querySelectorAll('.plans[data-billing]').forEach((el) => {
+        el.hidden = el.getAttribute('data-billing') !== target;
+      });
+    });
+  });
 })();

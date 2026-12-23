@@ -215,15 +215,42 @@ section p.sub {
   margin-top: 12px;
 }
 
-/* Editions / Download plans */
+/* Pricing toggle & 3-column plans */
+.toggle {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+.toggle div {
+  display: inline-flex;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 4px;
+}
+.toggle button {
+  border: 0;
+  background: transparent;
+  padding: 8px 18px;
+  border-radius: 9px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+}
+.toggle button.on {
+  background: #ffffff;
+  color: var(--text);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
 .plans {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-  max-width: 820px;
-  margin: 0 auto;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
   align-items: stretch;
 }
+.plans[hidden] { display: none !important; }
 .plan {
   background: var(--card);
   border: 1px solid var(--line);
@@ -234,7 +261,7 @@ section p.sub {
 }
 .plan.hl { border: 2px solid var(--blue); }
 .plan h3 { margin: 0; font-size: 20px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.plan .price { font-size: 36px; font-weight: 700; margin: 12px 0 2px; }
+.plan .price { font-size: 38px; font-weight: 700; margin: 12px 0 2px; }
 .plan .per { color: var(--muted); font-size: 14px; min-height: 22px; }
 .plan ul { list-style: none; padding: 0; margin: 18px 0 22px; flex: 1; }
 .plan li { padding: 5px 0 5px 24px; position: relative; font-size: 15px; }
@@ -246,6 +273,8 @@ section p.sub {
   font-weight: 700;
 }
 .plan .btn { text-align: center; width: 100%; }
+.no { color: #b0b6c0; font-weight: 600; }
+.tag.pro-tag { color: var(--blue); background: var(--soft); }
 .sha-box {
   margin-top: 12px;
   font-family: Consolas, "Cascadia Mono", monospace;
