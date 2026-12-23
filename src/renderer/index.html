@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:;">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC Cleaner Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <svg class="brand-icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="brandBg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2F80ED"/>
+              <stop offset="100%" stop-color="#1A65D8"/>
+            </linearGradient>
+          </defs>
+          <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#brandBg)"/>
+          <path d="M64 26 C67.5 47, 81 60.5, 102 64 C81 67.5, 67.5 81, 64 102 C60.5 81, 47 67.5, 26 64 C47 60.5, 60.5 47, 64 26 Z" fill="#FFFFFF"/>
+        </svg>
+        <div>
+          <div class="brand-title">PC Cleaner Pro</div>
+          <div class="brand-sub" id="platformLabel">Windows · 64-bit</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="sidebarNav">
+        <button class="nav-item active" data-view="clean"><span data-i18n="navClean">Dọn dẹp</span></button>
+        <button class="nav-item" data-view="disk"><span data-i18n="navDisk">Ổ đĩa</span></button>
+        <button class="nav-item" data-view="uninstall"><span data-i18n="navUninstall">Gỡ cài đặt</span></button>
+        <button class="nav-item" data-view="registry"><span data-i18n="navRegistry">Registry</span></button>
+        <button class="nav-item" data-view="updates"><span data-i18n="navUpdates">Cập nhật phần mềm</span></button>
+        <button class="nav-item" data-view="startup"><span data-i18n="navStartup">Khởi động</span></button>
+        <button class="nav-item" data-view="history"><span data-i18n="navHistory">Lịch sử</span></button>
+        <button class="nav-item" data-view="settings"><span data-i18n="navSettings">Cài đặt</span></button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="admin-btn" id="btnAdmin" data-i18n="runAsAdmin">Chạy với quyền quản trị</button>
+      </div>
+    </aside>
+
+    <main class="main-area" id="mainArea">
+      <div class="view-scroll" id="viewContainer"></div>
+      <div class="sticky-bar hidden" id="cleanStickyBar">
+        <div>
+          <div class="sticky-stat-big" id="selectedSizeText">0 B</div>
+          <div class="sticky-stat-sub" id="selectedCountText">0 file được chọn</div>
+        </div>
+        <label class="perm-check">
+          <input type="checkbox" id="chkPermanentDelete">
+          <span data-i18n="permDeleteLabel">Xóa vĩnh viễn (không hoàn tác được)</span>
+        </label>
+        <button class="btn btn-primary" id="btnRunClean" data-i18n="btnClean">Dọn dẹp</button>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <div class="modal-box">
+      <div class="modal-header">
+        <span id="modalTitle"></span>
+        <button class="btn btn-secondary btn-sm" id="modalCloseBtn">X</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer" id="modalFooter"></div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="i18n.js"></script>
+  <script src="treemap.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

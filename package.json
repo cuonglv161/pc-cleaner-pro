@@ -1,0 +1,59 @@
+{
+  "name": "pc-cleaner-pro",
+  "version": "1.0.0",
+  "description": "Safe, fast Windows PC cleaner with 7-day undo quarantine, interactive disk treemap, duplicate finder, clean uninstaller, registry cleaner, software/driver updater, startup manager and scheduled cleaning.",
+  "main": "src/main/main.js",
+  "author": "Le Van Cuong",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "start:scheduled": "electron . --scheduled-clean",
+    "test": "node test/verify_core.js",
+    "build:win": "electron-builder --win",
+    "build:portable": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^35.7.5",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.cuonglv.pccleanerpro",
+    "productName": "PC Cleaner Pro",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "artifactName": "PC-Cleaner-Pro-Setup-${version}.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "portable": {
+      "artifactName": "PC-Cleaner-Pro-Portable-${version}.${ext}"
+    }
+  }
+}

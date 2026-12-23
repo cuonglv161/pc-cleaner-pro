@@ -1,0 +1,94 @@
+:root {
+  --bg: #FFFFFF;
+  --bg-alt: #F8FAFC;
+  --text: #0F172A;
+  --muted: #475569;
+  --border: #E2E8F0;
+  --primary: #1A73E8;
+  --primary-hover: #155EC4;
+  --primary-soft: #EBF3FE;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-row { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; color: var(--text); text-decoration: none; }
+.nav-links { display: flex; align-items: center; gap: 20px; }
+.nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+.nav-links a:hover { color: var(--text); }
+.lang-select {
+  padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border);
+  background: #fff; font-size: 13px; color: var(--text); cursor: pointer;
+}
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 12px 22px; border-radius: 10px; font-weight: 600; font-size: 15px;
+  text-decoration: none; transition: 0.15s; border: 1px solid transparent;
+}
+.btn-sm { padding: 8px 15px; font-size: 13.5px; background: var(--primary); color: #fff !important; }
+.btn-sm:hover { background: var(--primary-hover); }
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-hover); }
+.btn-ghost { background: #fff; color: var(--text); border-color: var(--border); }
+.btn-ghost:hover { background: var(--bg-alt); }
+
+.hero { padding: 72px 0 64px; text-align: center; }
+.hero-inner { max-width: 780px; }
+.badge {
+  display: inline-block; padding: 6px 14px; border-radius: 99px;
+  background: var(--primary-soft); color: var(--primary);
+  font-size: 13px; font-weight: 600; margin-bottom: 20px;
+}
+.hero h1 { font-size: 46px; line-height: 1.15; letter-spacing: -1px; margin-bottom: 18px; }
+.lead { font-size: 17px; color: var(--muted); margin-bottom: 30px; }
+.cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 18px; }
+.os-meta { font-size: 13.5px; color: var(--muted); }
+.os-meta a { color: var(--primary); text-decoration: none; font-weight: 500; }
+.os-meta a:hover { text-decoration: underline; }
+
+.section-alt { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 68px 0; }
+h2 { font-size: 30px; letter-spacing: -0.5px; text-align: center; margin-bottom: 10px; }
+.sub { text-align: center; color: var(--muted); max-width: 640px; margin: 0 auto 40px; font-size: 16px; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+.card {
+  background: #fff; border: 1px solid var(--border); border-radius: 14px;
+  padding: 22px; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+.card h3 { font-size: 16.5px; margin-bottom: 8px; }
+.card p { font-size: 14px; color: var(--muted); }
+
+#faq { padding: 64px 0; }
+.faq-wrap { max-width: 760px; }
+.faq-wrap h2 { margin-bottom: 28px; }
+details {
+  border: 1px solid var(--border); border-radius: 12px;
+  padding: 16px 20px; margin-bottom: 12px; background: #fff;
+}
+summary { font-weight: 600; cursor: pointer; font-size: 15px; }
+details p { margin-top: 10px; color: var(--muted); font-size: 14.5px; }
+
+.footer { border-top: 1px solid var(--border); padding: 26px 0; font-size: 14px; color: var(--muted); }
+.footer-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.footer-links { display: flex; gap: 18px; }
+.footer-links a { color: var(--muted); text-decoration: none; }
+.footer-links a:hover { color: var(--primary); }
+
+@media (max-width: 680px) {
+  .hero h1 { font-size: 32px; }
+  .nav-links a:not(.btn) { display: none; }
+}

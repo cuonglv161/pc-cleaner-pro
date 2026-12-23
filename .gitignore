@@ -1,0 +1,19 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+release/
+out/
+
+# Secrets & Environment
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*
+
+# Logs & Runtime
+*.log
+npm-debug.log*
+*.tmp
+quarantine_test/
